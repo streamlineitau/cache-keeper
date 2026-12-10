@@ -1,0 +1,18 @@
+{
+  "name": "cache-keeper",
+  "version": "0.2.0",
+  "description": "Shows whether a chat's prompt cache is warm, how long is left and what a cold rewrite would cost; keeps big chats warm until that stops paying; asks before an expensive cold send; hands a chat off to a fresh one.",
+  "author": {
+    "name": "Feras Sleiman"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/streamlineitau/cache-keeper",
+  "homepage": "https://github.com/streamlineitau/cache-keeper",
+  "keywords": [
+    "prompt-cache",
+    "cost",
+    "status",
+    "handoff"
+  ],
+  "types": "./types/index.d.ts"
+}

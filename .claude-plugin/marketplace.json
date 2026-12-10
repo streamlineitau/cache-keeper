@@ -1,0 +1,6 @@
+{
+  "name": "local-mods",
+  "owner": { "name": "Feras Sleiman" },
+  "metadata": { "description": "Cache-Keeper: a Claude Code mod that shows and keeps a chat's prompt cache warm." },
+  "plugins": [{ "name": "cache-keeper", "source": "./" }]
+}
