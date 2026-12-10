@@ -1,3 +1,6 @@
+<img width="1280" height="640" alt="README banner · 1280×640@1x" src="https://github.com/user-attachments/assets/cd872d86-a20b-4773-a217-b21a437f1979" />
+
+
 # Cache-Keeper
 
 A mod for Claude Code that shows whether a chat's prompt cache is still warm, how long it has left, and what it would cost to rewrite once it goes cold.
@@ -73,7 +76,8 @@ The `session-handoff` skill is adapted from [softaworks/agent-toolkit](https://g
 
 ## Author
 
-Feras Sleiman
+Feras Sleiman<br>
+Streamline Information Technology Pty Ltd
 
 ## Licence
 
